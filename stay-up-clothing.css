@@ -232,9 +232,14 @@ a {
 
 .slides img {
   width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease-out, box-shadow 0.25s ease;
+}
+
+.slides img:hover {
+  transform: scale(1.05);
 }
 
 .prev, .next {
